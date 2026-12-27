@@ -11,6 +11,28 @@ Printable A4 templates for a full set of D&D dice: d4, d6, d8, d10, d12, d20 and
 | [Large, numbered](pdf/dnd-paper-dice-A4.pdf) | 7 | One die per page, about 45 mm per die, easier to fold |
 | [Large, blank](pdf/dnd-paper-dice-A4-blank.pdf) | 6 | Same, no numbers; print the d10 page twice for a d100 |
 
+## Preview
+
+Click a picture to open its PDF.
+
+<a href="pdf/dnd-paper-dice-one-page.pdf"><img src="previews/one-page.png" alt="One-page set with numbers" width="48%"></a>
+<a href="pdf/dnd-paper-dice-one-page-blank.pdf"><img src="previews/one-page-blank.png" alt="One-page set without numbers" width="48%"></a>
+
+<details>
+<summary>Show the large templates (one die per page)</summary>
+
+<a href="pdf/dnd-paper-dice-A4.pdf">
+<img src="previews/large-d4.png" alt="Large d4 template" width="32%">
+<img src="previews/large-d6.png" alt="Large d6 template" width="32%">
+<img src="previews/large-d8.png" alt="Large d8 template" width="32%">
+<img src="previews/large-d10.png" alt="Large d10 template" width="32%">
+<img src="previews/large-d12.png" alt="Large d12 template" width="32%">
+<img src="previews/large-d20.png" alt="Large d20 template" width="32%">
+<img src="previews/large-d100.png" alt="Large d100 template" width="32%">
+</a>
+
+</details>
+
 ## How to build
 
 1. Print at **100% / "Actual size"**. The line at the bottom of the page must measure 50 mm.
