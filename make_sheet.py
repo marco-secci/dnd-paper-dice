@@ -19,7 +19,7 @@ TAB_RATIO = 0.42  # maximum tab depth, relative to the length of its edge
 # The page has two columns, filled from top to bottom.
 COLUMN_CENTRES = (57, 153)
 COLUMN_WIDTH = 92
-COLUMN_TOP, COLUMN_BOTTOM = 264, 20
+COLUMN_TOP, COLUMN_BOTTOM = 264, 25
 LABEL_HEIGHT = 6  # space for the name above each net
 
 STYLE = drawing.Style(
@@ -98,7 +98,8 @@ def main():
     draw_header(pdf)
     for centre_x, items in zip(COLUMN_CENTRES, columns):
         draw_column(pdf, items, centre_x, blank)
-    drawing.draw_ruler(pdf, 12, "This line must measure 50 mm.", 3)
+    drawing.draw_ruler(pdf, 22, "This line must measure 50 mm.", 3)
+    drawing.draw_free_notice(pdf)
     pdf.save()
     print(f"Saved pdf/{filename}")
 

@@ -15,7 +15,7 @@ TAB_RATIO = 0.36  # maximum tab depth, relative to the length of its edge
 
 # The space for the net, between the instructions and the ruler.
 NET_MAX_WIDTH, NET_MAX_HEIGHT = 188, 192
-NET_CENTRE_Y = 120
+NET_CENTRE_Y = 125
 
 STYLE = drawing.Style(
     cut_width=0.25,
@@ -68,8 +68,9 @@ def draw_page(pdf, die, blank):
     drawing.draw_preview(pdf, die, net, centre=178 + 267j, size=30, blank=blank)
     drawing.draw_net(pdf, die, net, STYLE, blank)
     drawing.draw_ruler(
-        pdf, 14, 'This line is 50 mm when printed at 100% / "Actual size".', 3.2
+        pdf, 22, 'This line is 50 mm when printed at 100% / "Actual size".', 3.2
     )
+    drawing.draw_free_notice(pdf)
     pdf.showPage()
 
 

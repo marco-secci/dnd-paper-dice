@@ -2,6 +2,8 @@
 
 Printable A4 templates for a full set of D&D dice: d4, d6, d8, d10, d12, d20 and d100. Print, cut, fold and glue.
 
+> **Did you pay for this?** These templates are free. Whoever sold them to you did so without permission and against the [license](LICENSE). Ask for your money back and report the listing.
+
 ## Templates
 
 | File | Pages | What it is |
@@ -35,7 +37,7 @@ Click a picture to open its PDF.
 
 ## How to build
 
-1. Print at **100% / "Actual size"**. The line at the bottom of the page must measure 50 mm.
+1. Print at **100% / "Actual size"**. The ruler near the bottom of the page must measure 50 mm.
 2. Use 120–160 g/m² paper for the one-page set, 160–200 g/m² for the large dice.
 3. Score the dashed lines, then cut along the solid lines, keeping the grey tabs.
 4. Fold every dashed line away from you, so the print stays outside.
@@ -72,6 +74,14 @@ python make_sheet.py --blank
 | `paper_dice/drawing.py` | Draws nets, numbers and the 3D preview |
 
 Each net is calculated by unfolding the 3D shape, and the scripts stop with an error if faces or tabs overlap.
+
+## License
+
+© 2026 Marco Secci. Everything in this repository is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); see [LICENSE](LICENSE) for the full text.
+
+- **You may** download, print, share and change these files for free.
+- **You must** credit Marco Secci, link to the license, and say if you changed anything.
+- **You may not** use them commercially. That includes selling the files, putting them behind a paywall, or selling printed copies.
 
 ## Why
 

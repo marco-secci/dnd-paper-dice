@@ -17,6 +17,16 @@ PAGE_WIDTH, PAGE_HEIGHT = 210, 297  # A4
 MARGIN = 12
 PDF_FOLDER = Path(__file__).resolve().parent.parent / "pdf"
 
+# Printed at the bottom of every page, because a seller can leave out the README
+# and the license, but these lines travel with the file.
+FREE_NOTICE = "Free to download, not for sale."
+FREE_NOTICE_ADVICE = (
+    "If you paid for this file, ask for a refund. "
+    "Get it free at github.com/marco-secci/dnd-paper-dice"
+)
+COPYRIGHT = "© 2026 Marco Secci. License: CC BY-NC 4.0 (non-commercial use only)."
+PROJECT_URL = "https://github.com/marco-secci/dnd-paper-dice"
+
 INK = (0.1, 0.1, 0.13)  # cut lines, numbers and text
 GREY = (0.42, 0.42, 0.47)  # fold lines and edge letters
 TAB_FILL = (0.9, 0.9, 0.92)
@@ -78,6 +88,18 @@ def draw_ruler(pdf, y, text, text_size):
     for x in (left, right):
         pdf.line(x, y - 1.5, x, y + 1.5)
     draw_text(pdf, right + 3, y - 1, text, text_size)
+
+
+def draw_free_notice(pdf):
+    """State at the bottom of the page that the file is free and not for sale."""
+    size = 3.2
+    draw_text(pdf, MARGIN, 14, FREE_NOTICE, size, BOLD)
+    advice_x = MARGIN + pdf.stringWidth(FREE_NOTICE + " ", BOLD, size)
+    draw_text(pdf, advice_x, 14, FREE_NOTICE_ADVICE, size)
+    draw_text(pdf, MARGIN, 10, COPYRIGHT, size)
+
+    advice_end = advice_x + pdf.stringWidth(FREE_NOTICE_ADVICE, FONT, size)
+    pdf.linkURL(PROJECT_URL, (MARGIN, 13, advice_end, 17), relative=1)
 
 
 # --- Nets --------------------------------------------------------------------
