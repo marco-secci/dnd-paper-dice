@@ -50,3 +50,7 @@ python make_sheet.py --blank
 | `paper_dice/drawing.py` | Draws nets, numbers and the 3D preview |
 
 Each net is calculated by unfolding the 3D shape, and the scripts stop with an error if faces or tabs overlap.
+
+## Why
+
+I made these (tbh, Claude did) so I didn't have to buy a similar digital sheet online, and I think it's good that they are publicly available for free to anyone who needs them.
