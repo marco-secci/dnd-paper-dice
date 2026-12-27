@@ -23,7 +23,7 @@ The d100 is a percentile die: roll it with the d10. 00 and 0 together mean 100.
 
 ## Generate the PDFs
 
-Needs Python 3. The PDFs are written to `pdf/`.
+Needs Python 3.10 or newer. The PDFs are written to `pdf/`.
 
 ```bash
 pip install -r requirements.txt
@@ -33,7 +33,20 @@ python make_sheet.py           # one-page set
 python make_sheet.py --blank
 ```
 
-- To change the size of the one-page dice, edit `K` in `make_sheet.py` (0.45 = 45% of the large templates).
-- Number sizes are in `SIZE` and colours in `INK` and `GREY`, all in `make_dice.py`.
+- To change the size of the one-page dice, edit `SCALE` in `make_sheet.py` (0.45 = 45% of the large templates).
+- Number sizes and the size of the large dice are at the top of `paper_dice/dice.py`.
+- Colours and fonts are at the top of `paper_dice/drawing.py`.
+- For a different number layout, change `RANDOM_SEED` in `paper_dice/dice.py`.
+
+## How the code is organised
+
+| File | What it does |
+|---|---|
+| `make_dice.py`, `make_sheet.py` | The two scripts to run: page layout and text |
+| `paper_dice/geometry.py` | 3D solids: corners, faces, and which faces touch |
+| `paper_dice/dice.py` | Defines each die: shape, net layout and numbers |
+| `paper_dice/numbering.py` | Spreads high and low numbers evenly |
+| `paper_dice/nets.py` | Unfolds a solid and adds the glue tabs |
+| `paper_dice/drawing.py` | Draws nets, numbers and the 3D preview |
 
 Each net is calculated by unfolding the 3D shape, and the scripts stop with an error if faces or tabs overlap.
