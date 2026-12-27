@@ -80,7 +80,7 @@ Each net is calculated by unfolding the 3D shape, and the scripts stop with an e
 © 2026 Marco Secci. Everything in this repository is licensed under [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/); see [LICENSE](LICENSE) for the full text.
 
 - **You may** download, print, share and change these files for free.
-- **You must** credit Marco Secci, link to the license, and say if you changed anything.
+- Credit to creator, with link to the license, is **appreciated**. If you choose to credit me, please say if you changed anything.
 - **You may not** use them commercially. That includes selling the files, putting them behind a paywall, or selling printed copies.
 
 ## Why
