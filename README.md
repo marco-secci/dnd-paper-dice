@@ -1,1 +1,39 @@
 # dnd-paper-dice
+
+Printable A4 templates for a full set of D&D dice: d4, d6, d8, d10, d12, d20 and d100. Print, cut, fold and glue.
+
+## Templates
+
+| File | Pages | What it is |
+|---|---|---|
+| [One page, numbered](pdf/dnd-paper-dice-one-page.pdf) | 1 | Whole set, about 20 mm per die (close to real dice) |
+| [One page, blank](pdf/dnd-paper-dice-one-page-blank.pdf) | 1 | Same, no numbers; the d10 appears twice, once for the d100 |
+| [Large, numbered](pdf/dnd-paper-dice-A4.pdf) | 7 | One die per page, about 45 mm per die, easier to fold |
+| [Large, blank](pdf/dnd-paper-dice-A4-blank.pdf) | 6 | Same, no numbers; print the d10 page twice for a d100 |
+
+## How to build
+
+1. Print at **100% / "Actual size"**. The line at the bottom of the page must measure 50 mm.
+2. Use 120–160 g/m² paper for the one-page set, 160–200 g/m² for the large dice.
+3. Score the dashed lines, then cut along the solid lines, keeping the grey tabs.
+4. Fold every dashed line away from you, so the print stays outside.
+5. Glue each tab behind the edge with the same letter. Close the last face at the end.
+
+The d100 is a percentile die: roll it with the d10. 00 and 0 together mean 100.
+
+## Generate the PDFs
+
+Needs Python 3. The PDFs are written to `pdf/`.
+
+```bash
+pip install -r requirements.txt
+python make_dice.py            # large templates
+python make_dice.py --blank
+python make_sheet.py           # one-page set
+python make_sheet.py --blank
+```
+
+- To change the size of the one-page dice, edit `K` in `make_sheet.py` (0.45 = 45% of the large templates).
+- Number sizes are in `SIZE` and colours in `INK` and `GREY`, all in `make_dice.py`.
+
+Each net is calculated by unfolding the 3D shape, and the scripts stop with an error if faces or tabs overlap.
